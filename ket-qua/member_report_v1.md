@@ -8,9 +8,9 @@ Vòng 2 đã được lập lịch đổi K1/K2 trong [TEAM.md](../TEAM.md), nh�
 | TV3 | Tác giả L3; K1 L1, K2 L2 (vòng 2) | Đã xong (`r2_L3_T`, `r2_L1_K1`, `r2_L2_K2`, 83 dòng audit) |
 | TV4 | Tác giả L4; K1 L2, K2 L3 (vòng 2); QC5 | Đã xong L4 và QC5 (Hold); chưa có `r2_L2_K1`, `r2_L3_K2` |
 | TV1 | Review L1, ghi audit E1–E8, xuất snapshot K2 của các lượt được giao | Chờ xác nhận |
-| TV5 | Tác giả L5, báo cáo và đóng gói | Đã có bản T và K1 từ CVAT task 29. Bản K1 có 81 hộp và đã được người dùng xác nhận. Chờ K2 của TV1 |
+| TV5 | Tác giả L5, báo cáo và đóng gói | Đã có bản T, K1 và K2 từ CVAT task 29. Bản K2 có 81 hộp và đã được người dùng xác nhận |
 
-Các snapshot còn trùng `r0` (`r*_L1_T`, `r*_L3_K1/K2`, `r*_L4_K1`) cần review trước khi dùng để tính Gold/F1. Với L5, các bản vòng 2 dùng ID cũ cần được thay bằng kết quả K1 và K2 trên task 29.
+Các snapshot còn trùng `r0` (`r*_L1_T`, `r*_L3_K1/K2`, `r*_L4_K1`) cần review trước khi dùng để tính Gold/F1. L5 đã cập nhật K1 và K2 từ task 29. Hai hộp `s05f01/3103` và `s05f05/3230` vẫn chờ phân xử và được giữ nguyên trong K2.
 
 ## TV5 · tác giả L5 vòng 2
 
