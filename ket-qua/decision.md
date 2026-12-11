@@ -2,6 +2,8 @@
 
 ## Kết luận: **Hold**
 
+Trạng thái bàn giao cuối buổi là **Hold**. Trong 62 hộp lấy mẫu, 8 hộp đạt, 5 hộp sai, 3 hộp chờ phân xử và 46 hộp chưa có kết luận. Báo cáo Gold chờ số liệu Coach công bố trên bộ K2 đã khóa.
+
 Lý do theo thứ tự luật mục 8.5:
 
 1. Không có lỗi nặng đã xác minh trong mẫu, không có E5 nặng đã xác minh trong lượt quét → chưa phải Rework.
