@@ -1,5 +1,5 @@
 qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
-QC-001,L1,s01f00,p22,Car,11.90,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
+QC-001,L1,s01f00,p22,Car,11.90,sai,E4,chinh,R-CLS-01,0,Cam08 thấy người đang đi xe máy và cụm LiDAR hẹp nằm ở cùng vị trí. Nhãn Car sai lớp.
 QC-002,L1,s01f01,p23,Cyclist,20.53,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
 QC-003,L1,s01f02,p13,Cyclist,38.29,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
 QC-004,L1,s01f02,p5,Car,14.69,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
@@ -16,7 +16,7 @@ QC-014,L2,s02f00,p10,Car,40.61,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
 QC-015,L2,s02f00,p4,Car,12.40,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
 QC-016,L2,s02f00,p5,Car,28.74,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-017,L2,s02f02,p10,Cyclist,20.56,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
-QC-018,L2,s02f02,p22,Car,29.93,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
+QC-018,L2,s02f02,p22,Car,29.93,cho_phan_xu,,,R-GEO-04,1,Chỉ có 2 điểm LiDAR trong hộp. Cam05 và Cam06 đều bị xe gần che; chưa xác định được có ô tô riêng hay không.
 QC-019,L2,s02f02,p4,Car,16.13,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-020,L2,s02f02,p9,Car,35.12,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
 QC-021,L2,s02f03,p17,Car,18.63,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
@@ -24,16 +24,16 @@ QC-022,L2,s02f04,p6,Car,19.85,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa rev
 QC-023,L2,s02f04,p9,Car,11.30,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
 QC-024,L2,s02f05,p15,Car,37.17,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
 QC-025,L2,s02f05,p29,Cyclist,41.06,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
-QC-026,L3,s03f00,p14,Car,7.88,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
+QC-026,L3,s03f00,p14,Car,7.88,sai,E6,chinh,R-GEO-04,0,Cam07 thấy dải cây dưới biển. BEV xác nhận điểm trong hộp nối tiếp dải cây dọc lề.
 QC-027,L3,s03f00,p18,Car,20.89,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-028,L3,s03f00,p8,Car,33.23,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-029,L3,s03f02,p10,Car,33.41,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
 QC-030,L3,s03f02,p12,Car,16.60,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
-QC-031,L3,s03f02,p17,Car,7.86,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
-QC-032,L3,s03f03,p14,Car,9.02,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
+QC-031,L3,s03f02,p17,Car,7.86,sai,E6,chinh,R-GEO-04,0,Cam07 và BEV xác nhận hộp nằm trên dải cây dọc lề.
+QC-032,L3,s03f03,p14,Car,9.02,sai,E6,chinh,R-GEO-04,0,Cam07 và LiDAR cho thấy hộp phủ dải cây và mép đường thay vì ô tô.
 QC-033,L3,s03f03,p19,Car,37.75,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
 QC-034,L3,s03f03,p3,Car,12.04,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
-QC-035,L3,s03f04,p14,Car,7.93,cho_kiem,,,R_QC5_PENDING,1,Chưa kiểm
+QC-035,L3,s03f04,p14,Car,7.93,sai,E6,chinh,R-GEO-04,0,Cam07 thấy dải cây và cọc chống. BEV và Side xác nhận hộp bám cụm điểm đó.
 QC-036,L3,s03f04,p15,Car,12.31,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-037,L3,s03f05,p12,Car,33.07,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-038,L4,s04f00,p10,Car,22.70,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
