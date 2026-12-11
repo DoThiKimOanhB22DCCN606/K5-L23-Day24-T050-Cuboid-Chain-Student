@@ -224,3 +224,6 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L1,s01f05,p25,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.60 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
 2,L1,s01f05,p28,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.63 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
 2,L1,s01f05,,Truck,TV1,TV2,3,E5,nang,co,T,"Xe tải/van 1.000 điểm tại (12,4; 17,8 m), d=21,7 m <=30 m bị sót; bổ sung (R-COV-01)",0
+2,L5,s05f00,3048,Car,TV5,,2,E8,nhe,co,T,Cam05/Cam06: phan than xe bi cay che. Da bat occluded tren CVAT; nguoi dung da xac nhan ban K1. Phu trach K1: Nam (TV2).,0
+2,L5,s05f04,3182,Car,TV5,,2,E8,nhe,co,T,Cam01/Cam06: phan than xe bi cay che. Da bat occluded tren CVAT; nguoi dung da xac nhan ban K1. Phu trach K1: Nam (TV2).,0
+2,L5,s05f05,3211,Car,TV5,,2,E8,nhe,co,T,Cam05/Cam06: phan than xe bi cay che. Da bat occluded tren CVAT; nguoi dung da xac nhan ban K1. Phu trach K1: Nam (TV2).,0
