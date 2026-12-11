@@ -15,6 +15,21 @@
       "k1": "TV2",
       "ma_loi": "E3",
       "so_loi": 2
+    },
+    {
+      "k1": "TV5",
+      "ma_loi": "E4",
+      "so_loi": 1
+    },
+    {
+      "k1": "TV5",
+      "ma_loi": "E5",
+      "so_loi": 14
+    },
+    {
+      "k1": "TV5",
+      "ma_loi": "E6",
+      "so_loi": 44
     }
   ]
 }

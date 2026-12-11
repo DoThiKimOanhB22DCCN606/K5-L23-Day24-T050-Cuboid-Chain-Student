@@ -11,79 +11,88 @@
     "r1_L5_K1.csv",
     "r1_L5_T.csv"
   ],
-  "audit_so_duoc": 0,
-  "audit_ngoai_mau": {},
-  "co": 2740,
-  "khop": 0,
-  "recall": null,
-  "precision_toi_thieu": 0.0,
+  "audit_so_duoc": 134,
+  "audit_ngoai_mau": {
+    "E5": 14
+  },
+  "co": 2691,
+  "khop": 50,
+  "recall": 0.373,
+  "precision_toi_thieu": 0.019,
   "theo_ma_loi": {
     "E1": {
-      "audit": 0,
-      "co": 962,
-      "khop": 0,
-      "recall": null,
-      "precision_toi_thieu": 0.0
+      "audit": 34,
+      "co": 965,
+      "khop": 14,
+      "recall": 0.412,
+      "precision_toi_thieu": 0.015
     },
     "E2": {
-      "audit": 0,
-      "co": 518,
-      "khop": 0,
-      "recall": null,
-      "precision_toi_thieu": 0.0
+      "audit": 35,
+      "co": 475,
+      "khop": 18,
+      "recall": 0.514,
+      "precision_toi_thieu": 0.038
     },
     "E3": {
-      "audit": 0,
-      "co": 12,
+      "audit": 5,
+      "co": 9,
+      "khop": 5,
+      "recall": 1.0,
+      "precision_toi_thieu": 0.556
+    },
+    "E4": {
+      "audit": 1,
+      "co": 0,
       "khop": 0,
-      "recall": null,
-      "precision_toi_thieu": 0.0
+      "recall": 0.0,
+      "precision_toi_thieu": null
     },
     "E6": {
-      "audit": 0,
+      "audit": 45,
       "co": 34,
-      "khop": 0,
-      "recall": null,
-      "precision_toi_thieu": 0.0
+      "khop": 1,
+      "recall": 0.022,
+      "precision_toi_thieu": 0.029
     },
     "E7": {
-      "audit": 0,
-      "co": 1214,
-      "khop": 0,
-      "recall": null,
-      "precision_toi_thieu": 0.0
+      "audit": 14,
+      "co": 1208,
+      "khop": 12,
+      "recall": 0.857,
+      "precision_toi_thieu": 0.01
     }
   },
   "theo_luat": {
     "R_CENTER": {
-      "co": 1214,
-      "khop": 0,
-      "precision_toi_thieu": 0.0
+      "co": 1208,
+      "khop": 12,
+      "precision_toi_thieu": 0.01
     },
     "R_DAY": {
-      "co": 518,
-      "khop": 0,
-      "precision_toi_thieu": 0.0
+      "co": 475,
+      "khop": 18,
+      "precision_toi_thieu": 0.038
     },
     "R_HEADING": {
-      "co": 962,
-      "khop": 0,
-      "precision_toi_thieu": 0.0
+      "co": 965,
+      "khop": 14,
+      "precision_toi_thieu": 0.015
     },
     "R_OVERLAP": {
-      "co": 12,
-      "khop": 0,
-      "precision_toi_thieu": 0.0
+      "co": 10,
+      "khop": 1,
+      "precision_toi_thieu": 0.1
     },
     "R_PTS": {
-      "co": 22,
+      "co": 24,
       "khop": 0,
       "precision_toi_thieu": 0.0
     },
     "R_SIZE": {
-      "co": 12,
-      "khop": 0,
-      "precision_toi_thieu": 0.0
+      "co": 9,
+      "khop": 5,
+      "precision_toi_thieu": 0.556
     }
   }
 }
