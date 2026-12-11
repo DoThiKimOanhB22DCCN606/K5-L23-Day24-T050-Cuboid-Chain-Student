@@ -5,15 +5,15 @@
 Lý do theo thứ tự luật mục 8.5:
 
 1. Không có lỗi nặng đã xác minh trong mẫu, không có E5 nặng đã xác minh trong lượt quét → chưa phải Rework.
-2. **Thiếu hạn ngạch mẫu cuboid**: mới kiểm 10/60 hộp (chỉ L4). L1, L2, L3, L5 có `r2_L<n>_K2.csv` vẫn trùng bản pre-label, chưa qua T → K1 → K2, nên 48 hộp mẫu của các phần này để `cho_kiem`. Chưa có danh sách frame khó do Coach chỉ định (cần ≥6 hộp).
+2. **Chưa đủ kết quả kiểm**: mẫu cập nhật có 62 hộp, trong đó 8 hộp L4 có kết luận và 52 hộp còn `cho_kiem`. Chưa có danh sách frame khó do Coach chỉ định (cần ≥6 hộp).
 3. **Còn ca chờ phân xử**: 2 hộp trong mẫu L4 và 5 phát hiện quét frame L4 (`cho_phan_xu`).
 
-## Lô đã khóa
+## Bộ snapshot dùng để lấy mẫu
 
 | Mục | Giá trị |
 | --- | --- |
 | Phạm vi | 5 phần việc × 6 frame = 30 frame (`s01f00`–`s05f05`) |
-| Bộ snapshot v1 | `r2_L<n>_K2.csv` của L1–L5; SHA256 (16 ký tự đầu) `01fe8166c9b7dee8` |
+| Bộ snapshot v1 | `r2_L<n>_K2.csv` của L1–L5, gồm bản L5 đã chốt; SHA256 (16 ký tự đầu) `3a43a0851ce9d214`. Chờ nhóm xác nhận khóa toàn bộ bộ snapshot. |
 | Seed mẫu | `2405` — chạy lại: `python qc5_sample.py --seed 2405 ...` |
 | Guideline | v1 |
 
@@ -21,12 +21,12 @@ Lý do theo thứ tự luật mục 8.5:
 
 | Mẫu cuboid | Cả nhóm | Riêng L4 |
 | --- | ---: | ---: |
-| Hộp bốc mẫu (≤50 m) | 60 (12 × 5) | 12 |
-| Hộp đã kiểm, có kết luận | 10 | 10 |
+| Hộp bốc mẫu (≤50 m) | 62 (60 theo hạn ngạch và 2 hộp Truck/Bus bổ sung) | 12 |
+| Hộp đã kiểm, có kết luận | 8 | 8 |
 | Lỗi nặng / chính / nhẹ | 0 / 0 / 0 | 0 / 0 / 0 |
-| Chờ phân xử | 2 (+48 chưa kiểm) | 2 |
+| Chờ phân xử | 2 (+52 chưa kiểm) | 2 (+2 chưa kiểm) |
 | Dải 30–50 m trong mẫu | có | 4 hộp |
-| Truck/Bus | không có trong bộ snapshot | — |
+| Truck/Bus | có trong mẫu cập nhật | — |
 
 | Quét frame | Cả nhóm | Riêng L4 |
 | --- | ---: | ---: |
@@ -35,7 +35,7 @@ Lý do theo thứ tự luật mục 8.5:
 | Frame có E5 xác minh (sau v1) | 0 | 0 |
 | Phát hiện chờ phân xử | 5 | 5 |
 
-Phiếu `docs/qc5.html` với các số trên cho **Hold – Chưa đủ hạn ngạch mẫu cuboid**.
+QC5 vẫn **Hold** do số hộp có kết luận chưa đủ và còn ca chờ phân xử.
 
 ## Kết quả riêng phần việc L4
 
@@ -47,6 +47,6 @@ Phiếu `docs/qc5.html` với các số trên cho **Hold – Chưa đủ hạn n
 ## Việc tiếp theo
 
 1. TV1, TV2, TV3, TV5 hoàn tất T → K1 → K2 vòng 2 cho phần việc của mình rồi khóa `r2_L<n>_K2.csv`.
-2. Chạy lại `qc5_sample.py` với seed 2405 (mẫu L4 giữ nguyên nếu snapshot L4 không đổi), kiểm 48 hộp còn lại và quét frame thưa nhất của mỗi phần.
+2. Sau khi khóa bộ K2, kiểm 52 hộp đang chờ trong mẫu hiện tại và quét frame thưa nhất của mỗi phần. Nếu bộ K2 thay đổi, lấy lại mẫu với seed 2405 trước khi kiểm.
 3. Coach phân xử 2 hộp + 5 phát hiện L4; Coach chỉ định frame khó để lấy ≥6 hộp bẫy.
 4. Nhập lại tổng vào `docs/qc5.html` và cập nhật quyết định.
