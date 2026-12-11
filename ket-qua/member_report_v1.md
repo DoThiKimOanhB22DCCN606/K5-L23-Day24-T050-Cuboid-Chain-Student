@@ -7,9 +7,16 @@ Vòng 2 đã được lập lịch đổi K1/K2 trong [TEAM.md](../TEAM.md), nh�
 | TV2 | Tác giả L2; K2 L1, K1 L5 (vòng 2); phụ trách `checks.py` | Đã xong (`r2_L2_T`, `r2_L1_K2`, `r2_L5_K1`, 140 dòng audit, `checks.py` 7 luật) |
 | TV3 | Tác giả L3; K1 L1, K2 L2 (vòng 2) | Đã xong (`r2_L3_T`, `r2_L1_K1`, `r2_L2_K2`, 83 dòng audit) |
 | TV4 | Tác giả L4; K1 L2, K2 L3 (vòng 2); QC5 | Đã xong L4 và QC5 (Hold); chưa có `r2_L2_K1`, `r2_L3_K2` |
-| TV1, TV5 | Review phần L tương ứng, ghi audit E1–E8, xuất snapshot K2 | Chờ thực hiện |
+| TV1 | Review L1, ghi audit E1–E8, xuất snapshot K2 của các lượt được giao | Chờ xác nhận |
+| TV5 | Tác giả L5, báo cáo và đóng gói | Đã xuất `r2_L5_T.csv` từ CVAT task 29. Chờ K1 của TV2 và K2 của TV1 trên bản này |
 
-Snapshot còn trùng `r0` (chưa review) không dùng để tính gold/F1: các phần việc do `TV1` và `TV5` phụ trách (`r*_L1_T`, `r*_L3_K1/K2`, `r*_L4_K1`, `r*_L5_T`).
+Các snapshot còn trùng `r0` (`r*_L1_T`, `r*_L3_K1/K2`, `r*_L4_K1`) cần review trước khi dùng để tính Gold/F1. Với L5, các bản vòng 2 dùng ID cũ cần được thay bằng kết quả K1 và K2 trên task 29.
+
+## TV5 · tác giả L5 vòng 2
+
+- Bản `r2_L5_T.csv` có 81 cuboid trên sáu frame. Dùng Side để đối chiếu mặt đường trên `s05f04`, hạ đáy hộp `3180` từ −1,43 m xuống −1,72 m, giữ nguyên mặt nóc.
+- Chạy `checks.py` trên cùng 81 hộp trước và sau chỉnh sửa. Số cờ giảm từ 24 xuống 23 vì hộp `3180` hết cờ E2. Các cờ khác tiếp tục được đối chiếu trong lượt kiểm.
+- Chưa ghi thời gian thực tế trên 10 hộp. Mục tiêu cá nhân vẫn là tối đa 10 phút trên 10 hộp.
 
 ## TV2 · vòng 2
 

@@ -274,3 +274,7 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L5,s05f05,p28,Car,TV5,TV2,3,E2,chinh,co,T,"Đáy lệch mặt đường +0.53 m (>0,30 m) ở Side (R-GEO-02)"
 1,L5,s05f05,p28,Car,TV5,TV2,3,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m; cân tâm ở Front (R-GEO-05)"
 1,L5,s05f05,,Car,TV5,AI-ho-tro,2,E5,nang,co,T,"Đối chiếu có AI hỗ trợ. Cam01 thấy ô tô đen ở 25,13 m, với 186 điểm LiDAR trong hộp r0 ID 3207. Bản T không có hộp phủ. Đã thêm ID 3234 trên task 29."
+1,L5,s05f00,3056,Truck,TV5,AI-ho-tro,3,E3,chinh,co,T,"Cam09 và mặt trước LiDAR cho bề rộng khoảng 2,41 m ở dải 1–99%. Thu hộp từ 3,32 m về 2,60 m."
+1,L5,s05f00,3076,Car,TV5,AI-ho-tro,3,E6,chinh,co,T,"Hộp có 0 điểm LiDAR. Cam09 chiếu hộp lên đầu xe tải đã có nhãn riêng. Đã loại hộp."
+1,L5,s05f03,3147,Car,TV5,AI-ho-tro,3,E1,nang,co,T,"Cam07 cho thấy đầu xe trắng ở phía trái, ngược với hướng yaw của cuboid. Đã đảo 180°."
+1,L5,s05f05,3229,Truck,TV5,AI-ho-tro,3,E3,chinh,co,T,"Cam09 và mặt trước LiDAR cho bề rộng khoảng 2,46 m ở dải 1–99%. Thu hộp từ 3,40 m về 2,60 m."
