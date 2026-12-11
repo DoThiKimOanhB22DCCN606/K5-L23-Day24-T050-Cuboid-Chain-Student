@@ -1,0 +1,4 @@
+de_xuat_id,rule_id,clip_frame,quy_tac_hien_tai,de_nghi,bang_chung,trang_thai,nguoi_duyet
+CR-01,R_HEADING/R_CENTER,s01f00,3 luật starter,thêm hai luật sàng lọc E1/E7,5 phần đều có ca mô phỏng E1/E7,approved,TV1
+CR-02,R_DAY,s01f00,kiểm đáy khi nhớ,bắt buộc Side trước khi lưu,E2 vòng 1 giảm sau khi sửa,approved,TV4
+CR-03,R_QC5,s05f05,quét mẫu,quét ít nhất một frame mỗi phần,5/5 phần có frame đã quét,approved,TV4
