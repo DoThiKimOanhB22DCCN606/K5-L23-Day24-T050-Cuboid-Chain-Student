@@ -1,6 +1,52 @@
 {
-  "loi_tac_gia": [],
+  "loi_tac_gia": [
+    {
+      "tac_gia": "TV1",
+      "ma_loi": "E2",
+      "so_loi": 27
+    },
+    {
+      "tac_gia": "TV1",
+      "ma_loi": "E5",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "TV1",
+      "ma_loi": "E7",
+      "so_loi": 6
+    },
+    {
+      "tac_gia": "TV5",
+      "ma_loi": "E2",
+      "so_loi": 58
+    },
+    {
+      "tac_gia": "TV5",
+      "ma_loi": "E7",
+      "so_loi": 11
+    }
+  ],
   "loi_con_ton_sau_k1": [
+    {
+      "k1": "TV1",
+      "ma_loi": "E1",
+      "so_loi": 4
+    },
+    {
+      "k1": "TV1",
+      "ma_loi": "E2",
+      "so_loi": 58
+    },
+    {
+      "k1": "TV1",
+      "ma_loi": "E6",
+      "so_loi": 8
+    },
+    {
+      "k1": "TV1",
+      "ma_loi": "E7",
+      "so_loi": 11
+    },
     {
       "k1": "TV2",
       "ma_loi": "E1",

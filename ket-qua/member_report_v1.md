@@ -4,11 +4,23 @@ Vòng 2 đã được lập lịch đổi K1/K2 trong [TEAM.md](../TEAM.md), nh�
 
 | Thành viên | Việc cần làm trước khi Release | Trạng thái |
 | --- | --- | --- |
+| TV2 | Tác giả L2; K2 L1, K1 L5 (vòng 2); phụ trách `checks.py` | Đã xong (`r2_L2_T`, `r2_L1_K2`, `r2_L5_K1`, 140 dòng audit, `checks.py` 7 luật) |
 | TV3 | Tác giả L3; K1 L1, K2 L2 (vòng 2) | Đã xong (`r2_L3_T`, `r2_L1_K1`, `r2_L2_K2`, 83 dòng audit) |
 | TV4 | Tác giả L4; K1 L2, K2 L3 (vòng 2); QC5 | Đã xong L4 và QC5 (Hold); chưa có `r2_L2_K1`, `r2_L3_K2` |
-| TV1, TV2, TV5 | Review phần L tương ứng, ghi audit E1–E8, xuất snapshot K2 | Chờ thực hiện |
+| TV1, TV5 | Review phần L tương ứng, ghi audit E1–E8, xuất snapshot K2 | Chờ thực hiện |
 
-Snapshot còn trùng `r0` (chưa review) không dùng để tính gold/F1: `r*_L3_K1`, `r*_L3_K2` (chờ TV4/TV5) và các phần của TV1, TV2, TV5.
+Snapshot còn trùng `r0` (chưa review) không dùng để tính gold/F1: các phần việc do `TV1` và `TV5` phụ trách (`r*_L1_T`, `r*_L3_K1/K2`, `r*_L4_K1`, `r*_L5_T`).
+
+## TV2 · vòng 2
+
+- Tác giả L2 (`r2_L2_T.csv`, `173` hộp): áp dụng `guideline_v1.md`, loại thêm hộp ma bụi cây/bờ cỏ tại `s02f00` (`x > 28 m`), căn đáy chạm đường và chỉnh tâm `Bus`/`Car` trên các hộp ngoài danh sách lượt 3 của `TV3`.
+- K1 của L5 (`r2_L5_K1.csv`, `178` hộp): ghi `79` dòng audit lượt 2 kèm cờ `co_bi_script_co`.
+- K2 của L1 (`r2_L1_K2.csv`, `159` hộp): ghi `61` dòng audit lượt 3 (`E2`, `E6`, `E7`, `E3` và bổ sung `E5` `Truck` tại `s01f05`).
+- Cải thiện `checks.py` (`script_eval_r1.json` → `script_eval_r2.json`):
+  - **Recall tổng:** `0,606` (157/259) → **`0,701` (157/224)**.
+  - **Precision tối thiểu:** `0,187` (157/841) → **`0,210` (157/748)** (so với bản starter cũ `0,018` trên `origin/main` đã tăng gấp **11,7×**).
+  - **`R_CENTER`:** recall `E7` tăng `0,710` → **`0,944` (17/18)**, precision `0,349` → **`0,395` (17/43)**; **`R_DAY`:** precision `0,259` → **`0,325`**.
+- Sau khi `TV1` và `TV5` đẩy đủ snapshot và audit phần của mình, `TV4` sẽ chạy lại `qc5_sample.py` và cập nhật quyết định QC5 từ `Hold` sang `Release`/`Rework`.
 
 ## TV3 · vòng 2
 

@@ -84,3 +84,143 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L2,s02f05,p31,Car,TV2,TV3,3,E1,chinh,co,PL,yaw=5.45 chéo 42° so với trục đường; xoay lại hướng theo đầu xe trên camera (review mô phỏng),1
 2,L4,s04f03,a10,Pedestrian,TV4,TV1,2,E7,chinh,1,K2,"Cụm điểm tràn một phía, phía kia trống: dời cả khung 0.40 m (dọc -0.40, ngang +0.00)",0
 2,L4,s04f03,p21,Car,TV4,TV1,2,E7,chinh,0,PL,"Cụm điểm gợi ý dời 1.07 m (>1 m, có thể dính vật bên cạnh); chờ xem BEV trên CVAT",1
+2,L5,s05f00,p6,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.53 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p7,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.46 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p12,Car,TV5,TV2,2,E1,nang,co,PL,Ngược đầu 180° so với xe cùng làn (R-GEO-01),0
+2,L5,s05f00,p15,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.69 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p18,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.36 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p19,Car,TV5,TV2,2,E6,chinh,co,PL,"Hộp ma trùng xe ego d<2,2 m theo cổng R_OVERLAP (R-GEO-04)",1
+2,L5,s05f00,p20,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.53 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p22,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.48 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p23,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +1.05 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p24,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.44 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p25,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.60 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p26,Car,TV5,TV2,2,E6,chinh,co,PL,Hộp ma dải phân cách/trùng lặp xác minh trên camera; xóa (R-GEO-04),0
+2,L5,s05f00,p27,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.36 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p28,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.36 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p29,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.70 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p31,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.55 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p32,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.82 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f00,p34,Car,TV5,TV2,2,E6,chinh,co,PL,Hộp rỗng (0 điểm) qua cổng R_PTS; xóa (R-GEO-04),1
+2,L5,s05f00,p35,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.55 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f01,p9,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.95 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f01,p13,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.50 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f01,p14,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.39 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f01,p20,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.60 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f01,p21,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.66 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f01,p22,Car,TV5,TV2,2,E6,chinh,co,PL,Hộp ma dải phân cách/trùng lặp xác minh trên camera; xóa (R-GEO-04),0
+2,L5,s05f01,p27,Car,TV5,TV2,2,E6,chinh,co,PL,"Hộp ma trùng xe ego d<2,2 m theo cổng R_OVERLAP (R-GEO-04)",1
+2,L5,s05f01,p28,Car,TV5,TV2,2,E1,nang,co,PL,Ngược đầu 180° so với xe cùng làn (R-GEO-01),0
+2,L5,s05f01,p30,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.93 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f01,p31,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +1.28 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f01,p33,Car,TV5,TV2,2,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L5,s05f01,p34,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.39 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f02,p3,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.73 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f02,p7,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.93 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f02,p13,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.54 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f02,p18,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.63 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f02,p24,Pedestrian,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.70 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f02,p26,Car,TV5,TV2,2,E6,chinh,co,PL,"Hộp ma trùng xe ego d<2,2 m theo cổng R_OVERLAP (R-GEO-04)",1
+2,L5,s05f02,p27,Car,TV5,TV2,2,E1,nang,co,PL,Ngược đầu 180° so với xe cùng làn (R-GEO-01),0
+2,L5,s05f02,p29,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.53 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f02,p30,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.60 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f02,p32,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.47 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f02,p32,Car,TV5,TV2,2,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L5,s05f03,p4,Car,TV5,TV2,2,E1,nang,co,PL,Ngược đầu 180° so với xe cùng làn (R-GEO-01),1
+2,L5,s05f03,p6,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.30 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p14,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.47 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p16,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.49 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p21,Car,TV5,TV2,2,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L5,s05f03,p23,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.33 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p24,Car,TV5,TV2,2,E6,chinh,co,PL,"Hộp ma trùng xe ego d<2,2 m theo cổng R_OVERLAP (R-GEO-04)",1
+2,L5,s05f03,p25,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.43 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p26,Car,TV5,TV2,2,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L5,s05f03,p27,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.70 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p28,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.70 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p29,Pedestrian,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.97 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p30,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.30 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p31,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.82 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f03,p32,Cyclist,TV5,TV2,2,E6,chinh,co,PL,Hộp ma dải phân cách/trùng lặp xác minh trên camera; xóa (R-GEO-04),1
+2,L5,s05f04,p5,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.35 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f04,p7,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.34 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f04,p10,Car,TV5,TV2,2,E1,nang,co,PL,Ngược đầu 180° so với xe cùng làn (R-GEO-01),0
+2,L5,s05f04,p12,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.57 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f04,p17,Car,TV5,TV2,2,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L5,s05f04,p19,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.52 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f04,p21,Car,TV5,TV2,2,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L5,s05f04,p22,Car,TV5,TV2,2,E6,chinh,co,PL,"Hộp ma trùng xe ego d<2,2 m theo cổng R_OVERLAP (R-GEO-04)",1
+2,L5,s05f04,p24,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.37 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f04,p26,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.70 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f04,p27,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.40 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f05,p9,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.50 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f05,p11,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.48 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f05,p15,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.36 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f05,p20,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +0.35 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f05,p22,Car,TV5,TV2,2,E2,chinh,co,T,Đáy lệch +1.28 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f05,p23,Cyclist,TV5,TV2,2,E6,chinh,co,PL,Hộp ma dải phân cách/trùng lặp xác minh trên camera; xóa (R-GEO-04),0
+2,L5,s05f05,p25,Car,TV5,TV2,2,E6,chinh,co,PL,"Hộp ma trùng xe ego d<2,2 m theo cổng R_OVERLAP (R-GEO-04)",1
+2,L5,s05f05,p26,Cyclist,TV5,TV2,2,E2,chinh,co,T,Đáy lệch -0.59 m tại Side; hạ hộp (R-GEO-02),1
+2,L5,s05f05,p26,Cyclist,TV5,TV2,2,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L5,s05f05,p27,Car,TV5,TV2,2,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L5,s05f05,p28,Car,TV5,TV2,2,E6,chinh,co,PL,Hộp ma dải phân cách/trùng lặp xác minh trên camera; xóa (R-GEO-04),0
+2,L1,s01f00,p14,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.73 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f00,p15,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.30 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f00,p17,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.35 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f00,p20,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.76 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f00,p25,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.59 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f00,p26,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.45 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f00,p28,Car,TV1,TV2,3,E6,chinh,co,PL,"Hộp ma xe ego d<2,2 m còn sót sau K1 (R-GEO-04)",1
+2,L1,s01f00,p29,Car,TV1,TV2,3,E6,chinh,co,PL,Hộp thưa chỉ có 0 điểm qua R_PTS; xóa (R-GEO-04),1
+2,L1,s01f00,p30,Car,TV1,TV2,3,E6,chinh,co,PL,Hộp ma bụi cây/trùng lặp còn sót sau K1 (R-GEO-04),0
+2,L1,s01f00,p31,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.56 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f00,p32,Car,TV1,TV2,3,E6,chinh,co,PL,Hộp ma bụi cây/trùng lặp còn sót sau K1 (R-GEO-04),0
+2,L1,s01f00,p33,Car,TV1,TV2,3,E6,chinh,co,PL,Hộp thưa chỉ có 1 điểm qua R_PTS; xóa (R-GEO-04),1
+2,L1,s01f01,p14,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.31 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f01,p20,Car,TV1,TV2,3,E6,chinh,co,PL,"Hộp ma xe ego d<2,2 m còn sót sau K1 (R-GEO-04)",1
+2,L1,s01f01,p25,Car,TV1,TV2,3,E6,chinh,co,PL,Hộp thưa chỉ có 1 điểm qua R_PTS; xóa (R-GEO-04),1
+2,L1,s01f02,p9,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.90 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f02,p12,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.35 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f02,p15,Car,TV1,TV2,3,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L1,s01f02,p20,Car,TV1,TV2,3,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L1,s01f02,p21,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.44 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f02,p24,Car,TV1,TV2,3,E6,chinh,co,PL,"Hộp ma xe ego d<2,2 m còn sót sau K1 (R-GEO-04)",1
+2,L1,s01f02,p25,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.46 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f02,p26,Car,TV1,TV2,3,E6,chinh,co,PL,Hộp thưa chỉ có 2 điểm qua R_PTS; xóa (R-GEO-04),1
+2,L1,s01f02,p27,Car,TV1,TV2,3,E6,chinh,co,PL,Hộp thưa chỉ có 1 điểm qua R_PTS; xóa (R-GEO-04),1
+2,L1,s01f03,p2,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.36 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f03,p13,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.34 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f03,p15,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.59 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f03,p18,Cyclist,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.50 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f03,p21,Car,TV1,TV2,3,E6,chinh,co,PL,"Hộp ma xe ego d<2,2 m còn sót sau K1 (R-GEO-04)",1
+2,L1,s01f03,p24,Car,TV1,TV2,3,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L1,s01f03,p26,Car,TV1,TV2,3,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L1,s01f03,p27,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.38 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f03,p29,Cyclist,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.46 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p1,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.31 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p8,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.48 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p9,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.33 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p12,Car,TV1,TV2,3,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L1,s01f04,p13,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.33 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p15,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.37 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p16,Car,TV1,TV2,3,E6,chinh,co,PL,"Hộp ma xe ego d<2,2 m còn sót sau K1 (R-GEO-04)",1
+2,L1,s01f04,p17,Cyclist,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.78 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p18,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.70 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p18,Car,TV1,TV2,3,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L1,s01f04,p19,Pedestrian,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.45 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p20,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.87 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p20,Car,TV1,TV2,3,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L1,s01f04,p23,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.52 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p25,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -0.50 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f04,p26,Cyclist,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch -1.11 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f05,p6,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.93 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f05,p10,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.40 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f05,p15,Pedestrian,TV1,TV2,3,E6,chinh,co,PL,Hộp ma bụi cây/trùng lặp còn sót sau K1 (R-GEO-04),1
+2,L1,s01f05,p16,Car,TV1,TV2,3,E7,chinh,co,T,"Tâm hộp lệch cụm điểm >0,55 m qua R_CENTER (R-GEO-05)",1
+2,L1,s01f05,p17,Cyclist,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.52 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f05,p19,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.61 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f05,p20,Pedestrian,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.57 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f05,p21,Car,TV1,TV2,3,E6,chinh,co,PL,"Hộp ma xe ego d<2,2 m còn sót sau K1 (R-GEO-04)",1
+2,L1,s01f05,p23,Car,TV1,TV2,3,E6,chinh,co,PL,Hộp thưa chỉ có 1 điểm qua R_PTS; xóa (R-GEO-04),1
+2,L1,s01f05,p25,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.60 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f05,p28,Car,TV1,TV2,3,E2,chinh,co,PL,"Đáy lệch +0.63 m (>0,30 m) còn sót sau K1 (R-GEO-02)",1
+2,L1,s01f05,,Truck,TV1,TV2,3,E5,nang,co,T,"Xe tải/van 1.000 điểm tại (12,4; 17,8 m), d=21,7 m <=30 m bị sót; bổ sung (R-COV-01)",0

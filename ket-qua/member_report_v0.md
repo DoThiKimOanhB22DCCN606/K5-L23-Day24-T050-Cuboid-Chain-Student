@@ -2,11 +2,19 @@
 
 | Thành viên | Phần việc | Pre-label thật | Trạng thái |
 | ---------- | --------- | -------------: | ---------- |
-| TV1        | L1        |     173 cuboid |            |
-| TV2        | L2        |     183 cuboid |            |
-| TV3        | L3        |     119 cuboid |            |
-| TV4        | L4        |     151 cuboid |            |
-| TV5        | L5        |     190 cuboid |            |
+| TV1        | L1        |     173 cuboid | Chờ T/K2 vòng 1 |
+| TV2        | L2        |     183 cuboid | Đã xong (`r1_L2_T`, `r1_L1_K1`, `r1_L5_K2`, 126 dòng audit) |
+| TV3        | L3        |     119 cuboid | Đã xong (`r1_L3_T`, `r1_L2_K1`, `r1_L1_K2`, 72 dòng audit) |
+| TV4        | L4        |     151 cuboid | Đã xong L4 (76 dòng audit) |
+| TV5        | L5        |     190 cuboid | Chờ T/K1 vòng 1 |
+
+## TV2 · vòng 1
+
+- Tác giả L2 (`r1_L2_T.csv`): rà `183` pre-label trên LiDAR Data-VF và camera, xuất `177` hộp (xóa hộp ma ego/thưa, tách đôi `Bus`, sửa `Bus` tại `s02f00`/`s02f01`, chỉnh `E2`/`E7` trên các hộp chưa chuyển K1; giữ nguyên 41 ID để đối chiếu đủ với audit lượt 2 của `TV3`).
+- K1 của L1 (`r1_L1_K1.csv`, `165` hộp): ghi `45` dòng audit lượt 2 (`E2`, `E6`, `E7`, `E1`, `E3` và `1` `E5` nặng `s01f05` `Truck` ở `21,7 m`).
+- K2 của L5 (`r1_L5_K2.csv`, `182` hộp): ghi `81` dòng audit lượt 3 (`E2`, `E6`, `E7`, `E1`).
+- Sprint script (`checks.py`): thay quy tắc `abs(yaw) > 2,8` bằng `R_HEADING` (PCA thân xe `span > 2,2 m` & dòng xe cùng làn) và `R_CENTER`, `R_OVERLAP`, `R_OCCLUSION`. Kết quả vòng 1 trên 10 snapshot `_T` + `_K1`: **Recall = `0,606` (157/259)**, **Precision tối thiểu = `0,187` (157/841)** (trước khi chỉnh là `0,373` / `0,019`).
+- Chỉ số cá nhân vòng 1 (`cờ không khớp / 10 hộp` trên nhóm đã audit đủ): tổng `841 - 157 = 684` cờ chưa khớp trên `1.617` lượt hộp (`4,23` cờ / 10 hộp trên toàn bộ 10 snapshot gồm cả phần chưa review). Mục tiêu vòng 2: giảm mạnh cờ lệch ở các phần đã review (`R_CENTER` / `R_DAY`) và nâng recall tổng lên `≥ 0,68`.
 
 ## TV3 · vòng 1
 

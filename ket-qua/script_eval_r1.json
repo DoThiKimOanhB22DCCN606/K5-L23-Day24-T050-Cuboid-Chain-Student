@@ -11,35 +11,35 @@
     "r1_L5_K1.csv",
     "r1_L5_T.csv"
   ],
-  "audit_so_duoc": 134,
+  "audit_so_duoc": 259,
   "audit_ngoai_mau": {
-    "E5": 14
+    "E5": 15
   },
-  "co": 2691,
-  "khop": 50,
-  "recall": 0.373,
-  "precision_toi_thieu": 0.019,
+  "co": 841,
+  "khop": 157,
+  "recall": 0.606,
+  "precision_toi_thieu": 0.187,
   "theo_ma_loi": {
     "E1": {
-      "audit": 34,
-      "co": 965,
-      "khop": 14,
-      "recall": 0.412,
-      "precision_toi_thieu": 0.015
+      "audit": 39,
+      "co": 23,
+      "khop": 2,
+      "recall": 0.051,
+      "precision_toi_thieu": 0.087
     },
     "E2": {
-      "audit": 35,
-      "co": 475,
-      "khop": 18,
-      "recall": 0.514,
-      "precision_toi_thieu": 0.038
+      "audit": 120,
+      "co": 397,
+      "khop": 103,
+      "recall": 0.858,
+      "precision_toi_thieu": 0.259
     },
     "E3": {
-      "audit": 5,
-      "co": 9,
-      "khop": 5,
+      "audit": 6,
+      "co": 8,
+      "khop": 6,
       "recall": 1.0,
-      "precision_toi_thieu": 0.556
+      "precision_toi_thieu": 0.75
     },
     "E4": {
       "audit": 1,
@@ -49,50 +49,62 @@
       "precision_toi_thieu": null
     },
     "E6": {
-      "audit": 45,
-      "co": 34,
-      "khop": 1,
-      "recall": 0.022,
-      "precision_toi_thieu": 0.029
+      "audit": 62,
+      "co": 97,
+      "khop": 24,
+      "recall": 0.387,
+      "precision_toi_thieu": 0.247
     },
     "E7": {
-      "audit": 14,
-      "co": 1208,
-      "khop": 12,
-      "recall": 0.857,
-      "precision_toi_thieu": 0.01
+      "audit": 31,
+      "co": 63,
+      "khop": 22,
+      "recall": 0.71,
+      "precision_toi_thieu": 0.349
+    },
+    "E8": {
+      "audit": 0,
+      "co": 253,
+      "khop": 0,
+      "recall": null,
+      "precision_toi_thieu": 0.0
     }
   },
   "theo_luat": {
     "R_CENTER": {
-      "co": 1208,
-      "khop": 12,
-      "precision_toi_thieu": 0.01
+      "co": 63,
+      "khop": 22,
+      "precision_toi_thieu": 0.349
     },
     "R_DAY": {
-      "co": 475,
-      "khop": 18,
-      "precision_toi_thieu": 0.038
+      "co": 397,
+      "khop": 103,
+      "precision_toi_thieu": 0.259
     },
     "R_HEADING": {
-      "co": 965,
-      "khop": 14,
-      "precision_toi_thieu": 0.015
+      "co": 23,
+      "khop": 2,
+      "precision_toi_thieu": 0.087
     },
-    "R_OVERLAP": {
-      "co": 10,
-      "khop": 1,
-      "precision_toi_thieu": 0.1
-    },
-    "R_PTS": {
-      "co": 24,
+    "R_OCCLUSION": {
+      "co": 253,
       "khop": 0,
       "precision_toi_thieu": 0.0
     },
+    "R_OVERLAP": {
+      "co": 71,
+      "khop": 20,
+      "precision_toi_thieu": 0.282
+    },
+    "R_PTS": {
+      "co": 26,
+      "khop": 4,
+      "precision_toi_thieu": 0.154
+    },
     "R_SIZE": {
-      "co": 9,
-      "khop": 5,
-      "precision_toi_thieu": 0.556
+      "co": 8,
+      "khop": 6,
+      "precision_toi_thieu": 0.75
     }
   }
 }

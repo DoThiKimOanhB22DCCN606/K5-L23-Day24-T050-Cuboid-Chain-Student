@@ -56,24 +56,175 @@ class Context:
                 and math.hypot(other["x"] - box["x"], other["y"] - box["y"]) <= radius]
 
 
+def _corners(b):
+    c, s = math.cos(b["yaw"]), math.sin(b["yaw"])
+    return [(b["x"] + c * u - s * v, b["y"] + s * u + c * v)
+            for u, v in ((b["l"] / 2, b["w"] / 2), (-b["l"] / 2, b["w"] / 2),
+                         (-b["l"] / 2, -b["w"] / 2), (b["l"] / 2, -b["w"] / 2))]
+
+
+def _poly_area(poly):
+    return abs(sum(x1 * y2 - x2 * y1 for (x1, y1), (x2, y2) in zip(poly, poly[1:] + poly[:1]))) / 2
+
+
+def _clip(subject, clipper):
+    out = subject
+    for (ax, ay), (bx, by) in zip(clipper, clipper[1:] + clipper[:1]):
+        inside = lambda p: (bx - ax) * (p[1] - ay) - (by - ay) * (p[0] - ax) >= 0
+        src, out = out, []
+        for p, q in zip(src, src[1:] + src[:1]):
+            if inside(q):
+                if not inside(p):
+                    dx, dy, ex, ey = q[0] - p[0], q[1] - p[1], bx - ax, by - ay
+                    t = ((ax - p[0]) * ey - (ay - p[1]) * ex) / (dx * ey - dy * ex)
+                    out.append((p[0] + t * dx, p[1] + t * dy))
+                out.append(q)
+            elif inside(p):
+                dx, dy, ex, ey = q[0] - p[0], q[1] - p[1], bx - ax, by - ay
+                t = ((ax - p[0]) * ey - (ay - p[1]) * ex) / (dx * ey - dy * ex)
+                out.append((p[0] + t * dx, p[1] + t * dy))
+        if not out:
+            return []
+    return out
+
+
+def _bev_iou(a, b):
+    if math.hypot(a["x"] - b["x"], a["y"] - b["y"]) > (a["l"] + b["l"]) / 2 + 1.0:
+        return 0.0
+    inter = _clip(_corners(a), _corners(b))
+    inter_area = _poly_area(inter) if len(inter) >= 3 else 0.0
+    return inter_area / max(1e-6, a["l"] * a["w"] + b["l"] * b["w"] - inter_area)
+
+
+def _angle_diff(a, b):
+    d = abs((a - b) % math.tau)
+    return min(d, math.tau - d)
+
+
+def _angle_mod_pi(a, b):
+    d = abs((a - b) % math.pi)
+    return min(d, math.pi - d)
+
+
 def rule_day(box, ctx):
+    """Flag E2 when bottom z deviates from nearby ground_z by > 0.30 m."""
     ground = ctx.ground_z(box)
     bottom = box["z"] - box["h"] / 2
     return ["E2"] if ground is not None and abs(bottom - ground) > 0.3 else []
 
 
 def rule_size(box, ctx):
+    """Flag E3 when any dimension falls outside class bounds +-15%."""
     bounds = ctx.size_range(box["cls"])
     return ["E3"] if any(not low <= box[axis] <= high
                           for axis, (low, high) in zip(("l", "w", "h"), bounds)) else []
 
 
 def rule_pts(box, ctx):
-    # Few points are a reason to inspect E6, including when a real object is occluded.
+    """Flag E6 when fewer than 5 LiDAR points fall inside the cuboid."""
     return ["E6"] if len(ctx.points_in_box(box)) < 5 else []
 
 
-# Add at least three rule_* functions. Each returns a list of error codes.
+def rule_heading(box, ctx):
+    """Flag E1 from full-body PCA misalignment (>30 deg) or opposite same-lane flow (>120 deg)."""
+    if box["cls"] not in {"Car", "Truck", "Bus"} or math.hypot(box["x"], box["y"]) < 2.2:
+        return []
+    in_pts = ctx.points_in_box(box)
+    if len(in_pts) >= 15 and box["l"] / box["w"] > 1.5:
+        centered = in_pts[:, :2] - in_pts[:, :2].mean(axis=0)
+        vals, vecs = np.linalg.eigh(np.cov(centered.T))
+        idx = np.argsort(vals)[::-1]
+        vals, vecs = vals[idx], vecs[:, idx]
+        proj = centered @ vecs[:, 0]
+        span = float(np.percentile(proj, 98) - np.percentile(proj, 2))
+        if vals[0] / max(vals[1], 1e-6) > 3.5 and span > 2.2:
+            ang = math.atan2(vecs[1, 0], vecs[0, 0])
+            if _angle_mod_pi(box["yaw"], ang) > math.pi / 6:
+                return ["E1"]
+    if abs(box["x"]) < 10.0:
+        c, s = math.cos(box["yaw"]), math.sin(box["yaw"])
+        same_dir, opp_dir = 0, 0
+        for other in ctx.boxes:
+            if other["id"] == box["id"] or other["cls"] not in {"Car", "Truck", "Bus"}:
+                continue
+            if math.hypot(other["x"], other["y"]) < 2.2:
+                continue
+            dx, dy = other["x"] - box["x"], other["y"] - box["y"]
+            du = abs(c * dx + s * dy)
+            dv = abs(-s * dx + c * dy)
+            if dv < 1.3 and du < 22.0:
+                da = _angle_diff(box["yaw"], other["yaw"])
+                if da < math.radians(35):
+                    same_dir += 1
+                elif da > math.radians(135):
+                    opp_dir += 1
+        if opp_dir >= 2 and same_dir == 0:
+            return ["E1"]
+    return []
+
+
+def rule_center(box, ctx):
+    """Flag E7 when nearby object points extend asymmetrically beyond the box center."""
+    if math.hypot(box["x"], box["y"]) < 2.2:
+        return []
+    in_pts = ctx.points_in_box(box)
+    if len(in_pts) < 5:
+        return []
+    ground = ctx.ground_z(box)
+    z_min = (ground + 0.25) if ground is not None else (box["z"] - box["h"] / 2 + 0.2)
+    z_max = box["z"] + box["h"] / 2 + 0.3
+    u, v = ctx.footprint(box)
+    near_obj = ctx.points[
+        (u <= box["l"] / 2 + 0.6) & (v <= box["w"] / 2 + 0.4)
+        & (ctx.points[:, 2] >= z_min) & (ctx.points[:, 2] <= z_max)
+    ]
+    if len(near_obj) < 20:
+        return []
+    c, s = math.cos(box["yaw"]), math.sin(box["yaw"])
+    dx = near_obj[:, 0] - box["x"]
+    dy = near_obj[:, 1] - box["y"]
+    su = c * dx + s * dy
+    sv = -s * dx + c * dy
+    u_lo, u_hi = float(np.percentile(su, 2)), float(np.percentile(su, 98))
+    v_lo, v_hi = float(np.percentile(sv, 2)), float(np.percentile(sv, 98))
+    u_mid = (u_lo + u_hi) / 2.0
+    v_mid = (v_lo + v_hi) / 2.0
+    out_u = max(-u_lo, u_hi) > box["l"] / 2 + 0.20
+    out_v = max(-v_lo, v_hi) > box["w"] / 2 + 0.15
+    if (abs(u_mid) > 0.55 and out_u) or (abs(v_mid) > 0.40 and out_v):
+        return ["E7"]
+    return []
+
+
+def rule_overlap(box, ctx):
+    """Flag E6 for ego-origin ghost boxes or overlapping duplicate boxes (BEV IoU > 0.08)."""
+    if math.hypot(box["x"], box["y"]) < 2.2:
+        return ["E6"]
+    for other in ctx.neighbors(box, 3.5):
+        if _bev_iou(box, other) > 0.08:
+            return ["E6"]
+    return []
+
+
+def rule_occlusion(box, ctx):
+    """Flag E8 when occluded flag conflicts with LiDAR point count or line-of-sight blocking."""
+    n_pts = len(ctx.points_in_box(box))
+    if box["occluded"] and n_pts > 60:
+        return ["E8"]
+    dist = math.hypot(box["x"], box["y"])
+    if not box["occluded"] and dist > 4.0 and n_pts < 40:
+        ang_self = math.atan2(box["y"], box["x"])
+        half_ang = math.atan2(max(box["l"], box["w"]) / 2.0, dist)
+        for other in ctx.boxes:
+            if other["id"] == box["id"]:
+                continue
+            d_other = math.hypot(other["x"], other["y"])
+            if 2.2 < d_other < dist - 1.5:
+                ang_other = math.atan2(other["y"], other["x"])
+                half_other = math.atan2(max(other["l"], other["w"]) / 2.0, d_other)
+                if _angle_diff(ang_self, ang_other) < (half_other + half_ang * 0.4):
+                    return ["E8"]
+    return []
 
 
 def load_snapshot(path):
@@ -166,40 +317,6 @@ def main():
     else:
         write_flags(sys.stdout, flags)
     print(json.dumps(summary, ensure_ascii=False), file=sys.stderr)
-
-
-
-def rule_heading(box, ctx):
-    """Flag a heading that is almost opposite the canonical +x direction."""
-    import math
-    return ["E1"] if abs(box["yaw"]) > 2.8 else []
-
-
-def rule_center(box, ctx):
-    """Flag a populated box whose point centroid is visibly off-center."""
-    import math
-    points = ctx.points_in_box(box)
-    if len(points) < 5:
-        return []
-    dx = float(points[:, 0].mean()) - box["x"]
-    dy = float(points[:, 1].mean()) - box["y"]
-    return ["E7"] if math.hypot(dx, dy) > 0.30 else []
-
-
-def rule_overlap(box, ctx):
-    """Flag a possible duplicate when axis-aligned footprints overlap deeply."""
-    for other in ctx.neighbors(box, 1.5):
-        x_overlap = max(0.0, min(box["x"] + box["l"] / 2, other["x"] + other["l"] / 2) - max(box["x"] - box["l"] / 2, other["x"] - other["l"] / 2))
-        y_overlap = max(0.0, min(box["y"] + box["w"] / 2, other["y"] + other["w"] / 2) - max(box["y"] - box["w"] / 2, other["y"] - other["w"] / 2))
-        overlap = x_overlap * y_overlap
-        if overlap / max(0.01, min(box["l"] * box["w"], other["l"] * other["w"])) > 0.30:
-            return ["E6"]
-    return []
-
-
-def rule_occlusion(box, ctx):
-    """Require a manual review for an occluded box with unusually many points."""
-    return ["E8"] if box["occluded"] and len(ctx.points_in_box(box)) > 40 else []
 
 
 if __name__ == "__main__":
