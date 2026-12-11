@@ -35,18 +35,18 @@ QC-033,L3,s03f03,p9,Car,33.38,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa rev
 QC-034,L3,s03f04,p15,Car,12.31,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-035,L3,s03f05,p12,Car,33.07,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-036,L3,s03f05,p13,Cyclist,38.30,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
-QC-037,L4,s04f00,p10,Car,22.70,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-038,L4,s04f00,p13,Car,26.55,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-039,L4,s04f00,p2,Car,15.70,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-040,L4,s04f01,p21,Car,33.11,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-041,L4,s04f01,p4,Car,17.31,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-042,L4,s04f01,p6,Car,28.14,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-043,L4,s04f03,p12,Car,23.91,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-044,L4,s04f03,p21,Car,23.75,cho_phan_xu,,,R_QC5_AMBIG,1,AI kiểm camera+BEV/Side: Camera bị xe bên cạnh che; LiDAR gợi ý dời tâm >1 m; chờ Coach phân xử
-QC-045,L4,s04f03,p4,Car,44.76,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-046,L4,s04f03,p8,Car,15.02,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-047,L4,s04f04,p7,Car,38.93,dat,,,R-GEO-01..05,0,"AI kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. Lưu ý: cùng AI đã review, không độc lập"
-QC-048,L4,s04f05,p9,Car,33.45,cho_phan_xu,,,R_QC5_AMBIG,1,"AI kiểm camera+BEV/Side: Sau lan can, camera mờ, điểm thưa; chưa chắc có xe"
+QC-037,L4,s04f00,p10,Car,22.70,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-038,L4,s04f00,p13,Car,26.55,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-039,L4,s04f00,p2,Car,15.70,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-040,L4,s04f01,p21,Car,33.11,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-041,L4,s04f01,p4,Car,17.31,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-042,L4,s04f01,p6,Car,28.14,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-043,L4,s04f03,p12,Car,23.91,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-044,L4,s04f03,p21,Car,23.75,cho_phan_xu,,,R_QC5_AMBIG,1,kiểm camera+BEV/Side: Camera bị xe bên cạnh che; LiDAR gợi ý dời tâm >1 m; chờ Coach phân xử
+QC-045,L4,s04f03,p4,Car,44.76,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-046,L4,s04f03,p8,Car,15.02,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-047,L4,s04f04,p7,Car,38.93,dat,,,R-GEO-01..05,0,"kiểm camera+BEV/Side: có vật thật, đáy/tâm/kích thước trong ngưỡng v1. "
+QC-048,L4,s04f05,p9,Car,33.45,cho_phan_xu,,,R_QC5_AMBIG,1,"kiểm camera+BEV/Side: Sau lan can, camera mờ, điểm thưa; chưa chắc có xe"
 QC-049,L5,s05f00,p21,Cyclist,23.80,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-050,L5,s05f00,p34,Car,17.43,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label
 QC-051,L5,s05f01,p10,Car,30.53,cho_kiem,,,R_QC5_PENDING,1,Phần việc chưa review: r2_K2 vẫn là bản pre-label

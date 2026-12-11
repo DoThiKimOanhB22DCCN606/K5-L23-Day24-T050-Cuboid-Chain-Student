@@ -82,5 +82,5 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L2,s02f05,p25,Car,TV2,TV3,3,E2,chinh,co,PL,đáy lệch +0.51 m so với 7 hộp lân cận; dời cả hộp cho đáy chạm đường ở Side (review mô phỏng),0
 2,L2,s02f05,p27,Cyclist,TV2,TV3,3,E1,chinh,co,PL,yaw=0.41 chéo 24° so với trục đường; xoay lại hướng theo đầu xe trên camera (review mô phỏng),0
 2,L2,s02f05,p31,Car,TV2,TV3,3,E1,chinh,co,PL,yaw=5.45 chéo 42° so với trục đường; xoay lại hướng theo đầu xe trên camera (review mô phỏng),1
-2,L4,s04f03,a10,Pedestrian,TV4,AI-K1 (thay TV1),2,E7,chinh,1,K2,"Cụm điểm tràn một phía, phía kia trống: dời cả khung 0.40 m (dọc -0.40, ngang +0.00)",0
-2,L4,s04f03,p21,Car,TV4,AI-K1 (thay TV1),2,E7,chinh,0,PL,"Cụm điểm gợi ý dời 1.07 m (>1 m, có thể dính vật bên cạnh); chờ xem BEV trên CVAT",1
+2,L4,s04f03,a10,Pedestrian,TV4,TV1,2,E7,chinh,1,K2,"Cụm điểm tràn một phía, phía kia trống: dời cả khung 0.40 m (dọc -0.40, ngang +0.00)",0
+2,L4,s04f03,p21,Car,TV4,TV1,2,E7,chinh,0,PL,"Cụm điểm gợi ý dời 1.07 m (>1 m, có thể dính vật bên cạnh); chờ xem BEV trên CVAT",1
