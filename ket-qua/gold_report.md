@@ -1,6 +1,6 @@
 # Gold report
 
-Chưa có gold và chưa có snapshot K2 đã khóa. Pre-label PointPillars không được dùng làm gold. Bổ sung số Coach sau khi hoàn tất CVAT:
+Bộ K2 của L1–L5 đã được nhóm xác nhận khóa tại commit `28aa340`, SHA256 bắt đầu bằng `3a43a0851ce9d214`. Báo cáo chờ kết quả Gold do Coach công bố cho bộ snapshot này.
 
 | Hạng mục | Kết quả Coach | Bằng chứng |
 | --- | --- | --- |

@@ -6,13 +6,19 @@
 | TV2        | L2        |     183 cuboid | Đã xong (`r1_L2_T`, `r1_L1_K1`, `r1_L5_K2`, 126 dòng audit) |
 | TV3        | L3        |     119 cuboid | Đã xong (`r1_L3_T`, `r1_L2_K1`, `r1_L1_K2`, 72 dòng audit) |
 | TV4        | L4        |     151 cuboid | Đã xong L4 (76 dòng audit) |
-| TV5        | L5        |     190 cuboid | Chờ T/K1 vòng 1 |
+| TV5        | L5        |     190 cuboid | Đã xuất bản T, K1 và K2 từ CVAT task 29 |
+
+## L5 · kết quả vòng 1 trên CVAT
+
+- Task 29 có sáu frame. Snapshot có 190 cuboid ở `r0`, 81 ở T, 82 ở K1 và 81 ở K2. Rà soát K1 và K2 có AI hỗ trợ.
+- K1 thêm một Car bị bỏ sót (E5 nặng). K2 chỉnh hai chiều rộng Truck (E3), đảo hướng một Car (E1) và bỏ một hộp Car có 0 điểm LiDAR (E6). Hai ca `3103` và `3230` còn chờ xác nhận.
+- `prelabel.py cost` ghép hình học giữa `r0` và K2, cho 73 hộp giữ nguyên, 4 hộp chỉnh, 113 hộp xóa và 4 hộp thêm. Chi phí 39,9 đơn vị so với 81 nếu vẽ tay, tiết kiệm 50,7% theo công thức lab.
 
 ## TV2 · vòng 1
 
 - Tác giả L2 (`r1_L2_T.csv`): rà `183` pre-label trên LiDAR Data-VF và camera, xuất `177` hộp (xóa hộp ma ego/thưa, tách đôi `Bus`, sửa `Bus` tại `s02f00`/`s02f01`, chỉnh `E2`/`E7` trên các hộp chưa chuyển K1; giữ nguyên 41 ID để đối chiếu đủ với audit lượt 2 của `TV3`).
 - K1 của L1 (`r1_L1_K1.csv`, `165` hộp): ghi `45` dòng audit lượt 2 (`E2`, `E6`, `E7`, `E1`, `E3` và `1` `E5` nặng `s01f05` `Truck` ở `21,7 m`).
-- K2 của L5 (`r1_L5_K2.csv`, `182` hộp): ghi `81` dòng audit lượt 3 (`E2`, `E6`, `E7`, `E1`).
+- Bản L5 trước khi có kết quả CVAT có `182` hộp và `81` dòng audit lượt 3 (`E2`, `E6`, `E7`, `E1`). Các dòng dùng ID dạng `p…` thuộc bản cũ. Xem kết quả CVAT hiện tại ở mục L5 bên dưới.
 - Sprint script (`checks.py`): thay quy tắc `abs(yaw) > 2,8` bằng `R_HEADING` (PCA thân xe `span > 2,2 m` & dòng xe cùng làn) và `R_CENTER`, `R_OVERLAP`, `R_OCCLUSION`. Kết quả vòng 1 trên 10 snapshot `_T` + `_K1`: **Recall = `0,606` (157/259)**, **Precision tối thiểu = `0,187` (157/841)** (trước khi chỉnh là `0,373` / `0,019`).
 - Chỉ số cá nhân vòng 1 (`cờ không khớp / 10 hộp` trên nhóm đã audit đủ): tổng `841 - 157 = 684` cờ chưa khớp trên `1.617` lượt hộp (`4,23` cờ / 10 hộp trên toàn bộ 10 snapshot gồm cả phần chưa review). Mục tiêu vòng 2: giảm mạnh cờ lệch ở các phần đã review (`R_CENTER` / `R_DAY`) và nâng recall tổng lên `≥ 0,68`.
 
