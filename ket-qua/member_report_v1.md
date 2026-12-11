@@ -4,9 +4,11 @@ Vòng 2 đã được lập lịch đổi K1/K2 trong [TEAM.md](../TEAM.md), nh�
 
 | Thành viên | Việc cần làm trước khi Release | Trạng thái |
 | --- | --- | --- |
-| TV1–TV5 | Review phần L tương ứng, ghi audit E1–E8, xuất snapshot K2 và ký QC5 | Chờ thực hiện |
+| TV3 | Tác giả L3; K1 L1, K2 L2 (vòng 2) | Đã xong (`r2_L3_T`, `r2_L1_K1`, `r2_L2_K2`, 83 dòng audit) |
+| TV4 | Tác giả L4; K1 L2, K2 L3 (vòng 2); QC5 | Đã xong L4 và QC5 (Hold); chưa có `r2_L2_K1`, `r2_L3_K2` |
+| TV1, TV2, TV5 | Review phần L tương ứng, ghi audit E1–E8, xuất snapshot K2 | Chờ thực hiện |
 
-Không dùng các file `r1_*`/`r2_*` hiện tại để tính gold/F1; chúng chỉ là bản sao pre-label để giữ cấu trúc hồ sơ.
+Snapshot còn trùng `r0` (chưa review) không dùng để tính gold/F1: `r*_L3_K1`, `r*_L3_K2` (chờ TV4/TV5) và các phần của TV1, TV2, TV5.
 
 ## TV3 · vòng 2
 
