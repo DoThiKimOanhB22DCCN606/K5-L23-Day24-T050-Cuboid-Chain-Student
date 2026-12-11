@@ -1,0 +1,3 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L4,s04f03,a10,Pedestrian,TV4,AI-K1 (thay TV1),2,E7,chinh,1,K2,"Cụm điểm tràn một phía, phía kia trống: dời cả khung 0.40 m (dọc -0.40, ngang +0.00)",0
+2,L4,s04f03,p21,Car,TV4,AI-K1 (thay TV1),2,E7,chinh,0,PL,"Cụm điểm gợi ý dời 1.07 m (>1 m, có thể dính vật bên cạnh); chờ xem BEV trên CVAT",1
