@@ -8,12 +8,12 @@ Lý do theo thứ tự luật mục 8.5:
 2. **Chưa đủ kết quả kiểm**: mẫu cập nhật có 62 hộp, trong đó 8 hộp L4 có kết luận và 52 hộp còn `cho_kiem`. Chưa có danh sách frame khó do Coach chỉ định (cần ≥6 hộp).
 3. **Còn ca chờ phân xử**: 2 hộp trong mẫu L4 và 5 phát hiện quét frame L4 (`cho_phan_xu`).
 
-## Bộ snapshot dùng để lấy mẫu
+## Bộ snapshot đã khóa
 
 | Mục | Giá trị |
 | --- | --- |
 | Phạm vi | 5 phần việc × 6 frame = 30 frame (`s01f00`–`s05f05`) |
-| Bộ snapshot v1 | `r2_L<n>_K2.csv` của L1–L5, gồm bản L5 đã chốt; SHA256 (16 ký tự đầu) `3a43a0851ce9d214`. Chờ nhóm xác nhận khóa toàn bộ bộ snapshot. |
+| Bộ snapshot v1 | Nhóm xác nhận khóa `r2_L<n>_K2.csv` của L1–L5 tại commit `28aa340`. Tổng 662 hộp. SHA256 của bộ `3a43a0851ce9d214942d1837067fc59d052447e846585632f24c251f723373ab`. |
 | Seed mẫu | `2405` — chạy lại: `python qc5_sample.py --seed 2405 ...` |
 | Guideline | v1 |
 
@@ -37,6 +37,8 @@ Lý do theo thứ tự luật mục 8.5:
 
 QC5 vẫn **Hold** do số hộp có kết luận chưa đủ và còn ca chờ phân xử.
 
+`checks.py` đã sàng lọc bộ K2 đã khóa. Trong 52 hộp chờ kiểm, 22 hộp có cờ cần ưu tiên đối chiếu: L1 có 2, L2 có 8, L3 có 8, L4 có 1 và L5 có 3. Kết luận QC5 cần đối chiếu cả các hộp không có cờ.
+
 ## Kết quả riêng phần việc L4
 
 - Review vòng 1 sửa 151 pre-label còn 121 hộp: xóa 44 hộp ma (E6), thêm 14 Pedestrian bị bỏ sót (E5, ≤30 m), đổi 1 Cyclist→Pedestrian (E4), hạ/nâng đáy 29 hộp (E2), dời tâm 14 hộp (E7), sửa kích thước 2 hộp (E3).
@@ -46,7 +48,6 @@ QC5 vẫn **Hold** do số hộp có kết luận chưa đủ và còn ca chờ 
 
 ## Việc tiếp theo
 
-1. TV1, TV2, TV3, TV5 hoàn tất T → K1 → K2 vòng 2 cho phần việc của mình rồi khóa `r2_L<n>_K2.csv`.
-2. Sau khi khóa bộ K2, kiểm 52 hộp đang chờ trong mẫu hiện tại và quét frame thưa nhất của mỗi phần. Nếu bộ K2 thay đổi, lấy lại mẫu với seed 2405 trước khi kiểm.
+1. Kiểm 52 hộp đang chờ trong mẫu hiện tại và quét frame thưa nhất của mỗi phần. Nếu bộ K2 thay đổi, lấy lại mẫu với seed 2405 trước khi kiểm.
 3. Coach phân xử 2 hộp + 5 phát hiện L4; Coach chỉ định frame khó để lấy ≥6 hộp bẫy.
 4. Nhập lại tổng vào `docs/qc5.html` và cập nhật quyết định.
